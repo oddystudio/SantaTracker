@@ -3,7 +3,7 @@
 크리스마스이브에 산타의 위치를 보여주는 ESP32-C3 키링입니다.
 An ESP32-C3 keychain that tracks Santa on Christmas Eve.
 
-- 📘 제작 가이드 / Build guide: [한국어](docs/SantaTracker_Guide_Kor.pdf) · [English](docs/SantaTracker_Guide_Eng.pdf)
+- 📘 제작 가이드 · 펌웨어 자동설치 / Build guide · web installer: https://oddystudio.github.io/SantaTracker/
 - 🖨️ 케이스 / Case: [MakerWorld](https://makerworld.com/en/models/3655350-santa-tracker-esp32-c3-keychain)
 
 ## 준비물 / Parts
